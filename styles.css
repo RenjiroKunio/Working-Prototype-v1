@@ -1,0 +1,141 @@
+/* Modern UI Styles for Guide Profile Page */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    background: #f5f7fa;
+    color: #222;
+    line-height: 1.6;
+    transition: background 0.3s, color 0.3s;
+}
+
+/* Dark Mode */
+body.dark {
+    background: #111;
+    color: #ddd;
+}
+
+/* Sticky Navbar */
+nav {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    background: #ffffffcc;
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    border-bottom: 1px solid #e5e5e5;
+    z-index: 1000;
+}
+
+body.dark nav {
+    background: #1a1a1acc;
+    border-color: #333;
+}
+
+nav .logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: inherit;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+nav a:hover {
+    color: #0a84ff;
+}
+
+/* Dark mode toggle */
+#darkModeToggle {
+    cursor: pointer;
+    border: none;
+    background: none;
+    font-size: 1.4rem;
+}
+
+/* Profile Header */
+.header-section {
+    padding: 60px 10%;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.header-section img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.header-text h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.header-text p {
+    font-size: 1.1rem;
+    opacity: 0.8;
+}
+
+/* Info Section */
+.info-section {
+    padding: 40px 10%;
+}
+
+.info-card {
+    background: #fff;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+body.dark .info-card {
+    background: #1c1c1c;
+    box-shadow: none;
+}
+
+.info-card:hover {
+    transform: translateY(-3px);
+}
+
+.info-card h2 {
+    margin-bottom: 10px;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 12px 20px;
+    background: #0a84ff;
+    color: white;
+    border-radius: 8px;
+    font-size: 1rem;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
